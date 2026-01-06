@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.coverage
+htmlcov/
+.env
+.venv
+venv/
+ENV/
+*.db
+*.sqlite
+*.sqlite3
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Build outputs
+dist/
+build/
+*.log
+
+# Data files
+data/db/*.db
+data/db/*.sqlite
+data/db/*.sqlite3
+data/vectors/
+backend/data/db/*.db
+backend/data/db/*.sqlite
+backend/data/db/*.sqlite3
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
